@@ -32,7 +32,7 @@ def main(argv=None):
         print(f"{out} exists. Use --force to overwrite.")
         return 1
 
-    print('Building animation (headless) — this may take a little while...')
+    print('Building animation (headless) - this may take a little while...')
     ani = am.run_simulation(frames_count=args.frames, headless=True)
     print('Animation object created; attempting to save...')
 

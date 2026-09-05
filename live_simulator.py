@@ -76,7 +76,7 @@ def plot_vectors(df: pd.DataFrame, title="Ephemeris"):
 
 
 def main():
-    st.title("AROW — Live Simulator Prototype")
+    st.title("AROW - Live Simulator Prototype")
 
     col1, col2 = st.columns([2, 1])
     with col1:
