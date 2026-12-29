@@ -6,10 +6,15 @@ insertion burn. What it is really about is the line of sight, since the
 interesting part of a flyby is the stretch where the Moon sits between the
 spacecraft and the only antenna that can hear it.
 
-![Free-return flyby](docs/flyby.gif)
+![A free return past the Moon, on white paper](docs/plate.webp)
 
-Earth on the left, the Moon on the right, the dashed line the planned path, the
-trail coloured by speed and the cyan line the Earth-to-spacecraft link.
+The dash-dot line is the planned path, the trail is coloured by speed and the
+thin line is the radio link. It turns red when the Moon is in the way. The bodies
+are drawn larger than they are. `python export_plate.py` draws this film again.
+
+## The simulator window
+
+![Free-return flyby](docs/flyby.gif)
 
 ## The moment the link goes
 
