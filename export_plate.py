@@ -20,6 +20,7 @@ from arthemis import main as am
 INK, GREY, PALE, RED = '#111111', '#555555', '#c4c4c4', '#d62728'
 logging.getLogger('matplotlib.font_manager').setLevel(logging.ERROR)
 plt.rcParams.update({'font.family': ['Arial', 'DejaVu Sans'], 'mathtext.fontset': 'cm'})
+PAPER = {'fc': 'white', 'ec': 'none', 'pad': 3}  # keeps the lines off the text
 MX, DAYS, FRAMES = am.MOON_X, am.MISSION_DAYS, 200
 
 
@@ -78,9 +79,9 @@ def main(out):
         else:
             ax.plot([0, x], [0, y], color=INK, lw=1, zorder=4)
         ax.plot([x], [y], 'o', ms=9, mfc=RED if off else plt.cm.jet(lim(speed[min(i, 1199)])), mec=INK, mew=1.2, zorder=8)
-        fig.text(.036, .085, 'A  F R E E  R E T U R N  P A S T  T H E  M O O N', fontsize=15, color=INK)
+        fig.text(.036, .085, 'A  F R E E  R E T U R N  P A S T  T H E  M O O N', fontsize=15, color=INK, bbox=PAPER)
         fig.text(.036, .045, 'The Moon cuts the radio link.' if off else 'The line to Earth is the radio link.',
-                 fontsize=11, color=RED if off else GREY)
+                 fontsize=11, color=RED if off else GREY, bbox=PAPER)
         fig.text(.964, .93, f'day {s * DAYS:.2f}', fontsize=11, color=GREY, ha='right')
         fig.text(.964, .893, f'{np.interp(s, s_all, speed):.2f} km/s', fontsize=11, color=GREY, ha='right')
         fig.canvas.draw()
